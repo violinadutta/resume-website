@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Violina Dutta | Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Violina Dutta</h1>
+    <p>B.Tech CSE Student | Software Developer | Data & AI Enthusiast</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Enthusiastic Computer Science Engineering student seeking internship and project opportunities 
+        in software development, data analysis, and emerging technologies.
+    </p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>📍 Guwahati, Assam, India</p>
+    <p>📞 +91 9101575454</p>
+    <p>📧 violinadutta1@gmail.com</p>
+    <p>🔗 LinkedIn: linkedin.com/in/violinadutta</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML, CSS, JavaScript, ReactJS</li>
+        <li>Python, C, C++</li>
+        <li>Oracle RDBMS</li>
+        <li>Figma, Canva, MS Office</li>
+        <li>Front-End Development</li>
+        <li>Digital Marketing & Communication</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Experience</h2>
+
+    <h3>Assam Electrical Grid Corporation Limited</h3>
+    <p>Student Trainee</p>
+    <p>Worked on Substation equipment, automation systems, relays and protection schemes.</p>
+
+    <h3>Vedaion Technologies Pvt. Ltd (TeaVeda Project)</h3>
+    <p>Student Intern</p>
+    <p>Worked on product research, digital branding, and customer experience.</p>
+    <p>Built responsive website using HTML, CSS and JavaScript.</p>
+
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <h3>Yak Semen Analysis Platform (Computer Vision)</h3>
+    <ul>
+        <li>YOLO based object detection</li>
+        <li>EfficientNet classification</li>
+        <li>Dataset annotation using CVAT</li>
+        <li>Docker deployment</li>
+        <li>Jetson Nano edge AI optimization</li>
+    </ul>
+
+    <h3>TeaVeda Website</h3>
+    <ul>
+        <li>Developed responsive website</li>
+        <li>Implemented UI and navigation</li>
+        <li>Testing and deployment</li>
+    </ul>
+
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p><b>B.Tech CSE</b> – Assam Don Bosco University (2023 – Present)</p>
+    <p>Higher Secondary – Gurukul Grammar Senior Secondary School</p>
+</section>
+
+<footer>
+    <p>© 2026 Violina Dutta</p>
+</footer>
+
+</body>
+</html>
+
